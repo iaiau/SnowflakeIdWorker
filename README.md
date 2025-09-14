@@ -1,2 +1,2 @@
 # SnowflakeIdWorker
-SnowflakeId生成器
+SnowflakeId (雪花算法id)生成器
